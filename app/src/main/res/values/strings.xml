@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Super Slot Machine</string>
+    <string name="solde">Balance: %1$d $</string>
+    <string name="solde_initial">Balance: 100 $</string>
+    <string name="credit_added">100$ added!</string>
+    <string name="gain">Win: %1$d $</string>
+    <string name="mise_1">1$</string>
+    <string name="mise_2">2$</string>
+    <string name="mise_5">5$</string>
+    <string name="jouer">PLAY</string>
+    <string name="mode_casse_cou">Risk Mode</string>
+    <string name="ajouter_100">Add 100$</string>
+    <string name="hint_code_secret">Enter secret code</string>
+    <string name="code_secret">Enter your secret code</string>
+    <string name="image1_desc">First slot image</string>
+    <string name="image2_desc">Second slot image</string>
+    <string name="image3_desc">Third slot image</string>
+    <string name="rafraichir">Refresh</string>
+    <string name="statistiques">Statistics</string>
+    <string name="aucune_stat">No statistics available</string>
+    <string name="titre_stats">Game History</string>
+    <string name="jeu_reinitialise">Game reset</string>
+    <string name="code_invalide">Code invalide</string>
+</resources>

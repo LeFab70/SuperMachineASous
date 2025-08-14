@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFF5E6">
+
+    <LinearLayout
+        android:id="@+id/mainContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+       
+        <TextView
+            android:id="@+id/textSolde"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/solde_initial"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+   
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/image1"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/bird"
+                android:contentDescription="@string/image1_desc"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageView
+                android:id="@+id/image2"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/diamond"
+                android:contentDescription="@string/image2_desc"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageView
+                android:id="@+id/image3"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/dog"
+                android:contentDescription="@string/image3_desc"/>
+        </LinearLayout>
+
+       
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="8dp">
+
+            <RadioGroup
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/radio1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/mise_1"
+                    android:checked="true"/>
+
+                <RadioButton
+                    android:id="@+id/radio2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/mise_2"/>
+
+                <RadioButton
+                    android:id="@+id/radio5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/mise_5"/>
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/boutonJouer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/jouer"
+                android:backgroundTint="#FF5722"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="16dp"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+
+       
+        <CheckBox
+            android:id="@+id/checkCasseCou"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/mode_casse_cou"
+            android:layout_marginBottom="16dp"/>
+
+      
+        <TextView
+            android:id="@+id/textAjouter100"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ajouter_100"
+            android:textStyle="bold"/>
+
+       
+        <EditText
+            android:id="@+id/editCode"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_code_secret"
+            android:inputType="textPassword"
+            android:imeOptions="actionDone"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginTop="4dp"/>
+
+        
+        <Button
+            android:id="@+id/boutonValiderCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Valider code"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Super Machine à Sous</string>
+    <string name="solde">Solde : %1$d $</string>
+    <string name="solde_initial">Solde : 100 $</string>
+    <string name="credit_added">100$ ajoutés !</string>
+    <string name="gain">Gain : %1$d $</string>
+    <string name="mise_1">1$</string>
+    <string name="mise_2">2$</string>
+    <string name="mise_5">5$</string>
+    <string name="jouer">JOUER</string>
+    <string name="mode_casse_cou">Mode Casse-Cou</string>
+    <string name="ajouter_100">Ajouter 100$</string>
+    <string name="hint_code_secret">Entrer le code secret</string>
+    <string name="code_secret">Entrer votre code secret</string>
+    <string name="image1_desc">Première image</string>
+    <string name="image2_desc">Deuxième image</string>
+    <string name="image3_desc">Troisième image</string>
+    <string name="rafraichir">Rafraîchir</string>
+    <string name="statistiques">Statistiques</string>
+    <string name="aucune_stat">Aucune statistique disponible</string>
+    <string name="titre_stats">Historique de jeu</string>
+    <string name="jeu_reinitialise">Jeu réinitialisé</string>
+    <string name="code_invalide">Invalid code</string>
+
+</resources>
